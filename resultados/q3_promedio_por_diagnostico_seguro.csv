@@ -1,0 +1,24 @@
+diagnosis,insurance,costo_promedio,num_visitas
+Covid-19,Mixto,280.0,1
+Covid-19,Publico,500.25,6
+Covid-19,Sin seguro,282.0,1
+Cáncer,Mixto,2315.0,2
+Cáncer,Privado,2393.75,4
+Cáncer,Publico,235.0,1
+Cáncer,Sin seguro,326.0,1
+Diabetes,Privado,216.07,4
+Diabetes,Publico,194.8,5
+Embarazo,Privado,218.0,2
+Embarazo,Publico,585.8,5
+Fractura,Mixto,1536.8,10
+Fractura,Privado,2216.68,10
+Fractura,Publico,2329.44,9
+Fractura,Sin seguro,461.63,3
+Hipertensión,Mixto,222.0,1
+Hipertensión,Privado,208.0,3
+Hipertensión,Publico,215.12,10
+Hipertensión,Sin seguro,218.0,1
+Neumonía,Mixto,836.25,4
+Neumonía,Privado,231.0,4
+Neumonía,Publico,726.04,10
+Neumonía,Sin seguro,322.0,3

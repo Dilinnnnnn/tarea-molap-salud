@@ -1,0 +1,25 @@
+diagnosis,insurance,city,costo_promedio,num_visitas
+Covid-19,Mixto,Quito,280.0,1
+Covid-19,Publico,Cuenca,1580.5,1
+Covid-19,Sin seguro,Guayaquil,282.0,1
+Cáncer,Mixto,Ambato,4350.0,1
+Cáncer,Privado,Loja,2393.75,4
+Cáncer,Publico,Loja,235.0,1
+Cáncer,Sin seguro,Loja,326.0,1
+Diabetes,Privado,Guayaquil,228.3,1
+Diabetes,Publico,Cuenca,200.5,2
+Embarazo,Privado,Ambato,218.0,1
+Embarazo,Privado,Loja,218.0,1
+Embarazo,Publico,Guayaquil,1170.0,1
+Fractura,Mixto,Quito,2526.67,3
+Fractura,Privado,Quito,3610.0,1
+Fractura,Publico,Ambato,2680.33,3
+Fractura,Sin seguro,Guayaquil,568.0,2
+Hipertensión,Mixto,Guayaquil,222.0,1
+Hipertensión,Privado,Ambato,232.0,1
+Hipertensión,Publico,Guayaquil,328.0,1
+Hipertensión,Sin seguro,Loja,218.0,1
+Neumonía,Mixto,Quito,1385.0,1
+Neumonía,Privado,Ambato,244.0,2
+Neumonía,Publico,Loja,1124.0,3
+Neumonía,Sin seguro,Guayaquil,341.0,2
