@@ -1,5 +1,7 @@
 # Tarea MOLAP (grupal) — Modelo estrella sobre atenciones médicas
 
+**Informe formal para entrega (encabezado, índice, figuras y tablas numeradas, referencias APA y declaración de uso de IA):** [informe.md](informe.md)
+
 Trabajo práctico de BI/OLAP construido a partir de `data/salud.csv` (100 visitas médicas entre el 2023-01-05 y el 2023-03-03). Se implementa un **modelo estrella**, una **vista de datos materializada** (data mart desnormalizado + cubo preagregado) y **consultas MOLAP** que responden las tres preguntas planteadas.
 
 ## Contenido del repositorio
